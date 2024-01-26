@@ -1,3 +1,5 @@
-export function add(a: number, b: number) {
-	return a + b;
-}
+import "reflect-metadata";
+
+export * from "./facade";
+export * from "./injection-token";
+export * from "./injector";
